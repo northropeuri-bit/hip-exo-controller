@@ -1,0 +1,24 @@
+{
+  "params": {
+    "k_s": 0.4699978855970615,
+    "θ_eq_s": -0.10014747165146502,
+    "k_sw": 0.08906377017791388,
+    "θ_eq_sw": -0.6,
+    "b_stance": 0.01598540613926885,
+    "b_swing": 0.015480736030297442,
+    "c_g_stance": 0.2974145449040305,
+    "c_g_swing": 0.0510457536910485,
+    "k_s,slope": -0.7815601582312691,
+    "Δθ": 0.1330225861663319
+  },
+  "loss": 0.0008673747541780417,
+  "loss_match": 0.0008488841106711221,
+  "loss_positive": 3.698128701383926e-05,
+  "n_cycles": 275,
+  "optimization": {
+    "success": false,
+    "iterations": 80,
+    "func_evals": 17322,
+    "message": "Maximum number of iterations has been exceeded."
+  }
+}
